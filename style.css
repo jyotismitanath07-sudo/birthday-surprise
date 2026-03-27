@@ -1,0 +1,145 @@
+body{
+margin:0;
+font-family:'Poppins';
+display:flex;
+justify-content:center;
+}
+
+/* container */
+.container{
+width:100%;
+max-width:420px;
+}
+
+/* 🌙 background */
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+background:linear-gradient(#0f2027,#203a43,#2c5364);
+z-index:-1;
+}
+
+/* card aesthetic */
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(12px);
+border-radius:20px;
+margin:20px;
+padding:20px;
+color:white;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+/* pages */
+.page{display:none;}
+.page.active{display:block}
+
+/* fonts */
+h1,h2{
+font-family:'Dancing Script';
+text-align:center;
+}
+
+.text{
+font-size:18px;
+text-align:center;
+line-height:1.6;
+}
+
+/* images */
+img{
+width:100%;
+border-radius:15px;
+margin-top:10px;
+}
+
+/* buttons */
+button{
+padding:10px 20px;
+border:none;
+border-radius:20px;
+background:#ffafcc;
+margin-top:10px;
+}
+
+/* candle glow */
+#cake{
+font-size:60px;
+position:relative;
+text-align:center;
+}
+
+#candle{
+position:absolute;
+top:-20px;
+left:50%;
+transform:translateX(-50%);
+animation:glow 1s infinite alternate;
+}
+
+@keyframes glow{
+from{filter:drop-shadow(0 0 2px yellow);}
+to{filter:drop-shadow(0 0 10px orange);}
+}
+
+/* scratch */
+canvas{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+}
+.scratch{position:relative}
+
+/* balloons */
+#balloons div{
+display:inline-block;
+font-size:30px;
+margin:10px;
+}
+
+/* hearts */
+#heartsGame div{
+position:absolute;
+font-size:30px;
+}
+
+/* floating hearts */
+.heart{
+position:fixed;
+bottom:0;
+animation:float 6s linear infinite;
+}
+@keyframes float{
+0%{transform:translateY(0)}
+100%{transform:translateY(-100vh)}
+}
+
+/* letter */
+.letter{
+background:white;
+color:black;
+padding:15px;
+border-radius:15px;
+margin-top:10px;
+}
+
+/* hide */
+.hide{display:none}
+
+/* 🎨 DIFFERENT BACKGROUNDS */
+.page:nth-child(2){background:linear-gradient(#ffe4e1,#fff0f5);}
+.page:nth-child(3){background:linear-gradient(#e0f7fa,#e6f4ea);}
+.page:nth-child(4){background:linear-gradient(#fff5e6,#ffe0cc);}
+.page:nth-child(5){background:linear-gradient(#f3e8ff,#fbcfe8);}
+.page:nth-child(6){background:linear-gradient(#ffe4e6,#fecdd3);}
+.page:nth-child(7){background:linear-gradient(#ecfccb,#d9f99d);}
+.page:nth-child(8){background:linear-gradient(#fdf2f8,#fbcfe8);}
+.page:nth-child(9){background:linear-gradient(#e0f2fe,#bae6fd);}
+.page:nth-child(10){background:linear-gradient(#fff1f2,#ffe4e6);}
+.page:nth-child(11){background:linear-gradient(#f0fdf4,#dcfce7);}
+
+h1, h2, .text {
+color:#111;   /* force dark readable text */
+}

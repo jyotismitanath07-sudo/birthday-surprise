@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Dancing+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+
+<audio id="music" loop>
+<source src="music.mpeg">
+</audio>
+
+<!-- 💖 PAGE 1 -->
+
+<div class="page active birthday-page card">
+
+<h1>Happy Birthday My Love 🎂💖</h1>
+
+<p class="text">
+Today is not just your birthday…  
+it’s the day my favorite person came into this world ✨  
+
+You are my happiness, my peace, my everything 💕
+Every moment with you feels like magic 💫
+
+I wish I could hug you right now
+and tell you how much you mean to me 💌
+
+I’m so lucky to have you…
+and I promise to love you more every single day 💖
+
+Happy Birthday my love… forever yours ♾️✨
+
+</p>
+
+<div id="cake">🎂<div id="candle">🕯️</div></div>
+
+<button onclick="blow()">Blow Candle</button> <button id="next1" class="hide" onclick="next()">Next</button>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="page card">
+<h2>Scratch our memory 💕</h2>
+
+<div class="scratch">
+<img src="photo1.jpg">
+<canvas id="scratch"></canvas>
+</div>
+
+<p class="text">The beginning of everything beautiful 💖</p>
+<button onclick="next()">Next</button>
+</div>
+
+<!-- PAGE 3 -->
+
+<div class="page card">
+<h2>Love meter 💖</h2>
+
+<input type="range" id="love">
+<p id="loveText">Slide 💕</p>
+
+<button id="next2" class="hide" onclick="next()">Next</button>
+
+<img src="photo2.jpg">
+<p class="text">You make my world brighter ✨</p>
+</div>
+
+<!-- PAGE 4 -->
+
+<div class="page card">
+<h2>Pop balloons 🎈</h2>
+<div id="balloons"></div>
+
+<button id="next3" class="hide" onclick="next()">Next</button>
+
+<img src="photo3.jpg">
+<p class="text">With you, everything feels perfect 💫</p>
+</div>
+
+<!-- PAGE 5 -->
+
+<div class="page card">
+<h2>Catch my love 💖</h2>
+<div id="heartsGame"></div>
+
+<button id="next4" class="hide" onclick="next()">Next</button>
+
+<img src="photo4.jpg">
+<p class="text">You are my happiness 💕</p>
+</div>
+
+<!-- PHOTO PAGES -->
+
+<div class="page card"><img src="photo5.jpg"><p class="text">My favorite person 💖</p><button onclick="next()">Next</button></div>
+<div class="page card"><img src="photo6.jpg"><p class="text">My peace 💌</p><button onclick="next()">Next</button></div>
+<div class="page card"><img src="photo7.png"><p class="text">The love of my life 💘</p><button onclick="next()">Next</button></div>
+<div class="page card"><img src="photo8.jpg"><p class="text">My forever and always 💫</p><button onclick="next()">Next</button></div>
+<div class="page card"><img src="photo9.jpg"><p class="text">You are my everything 💖</p><button onclick="next()">Next</button></div>
+
+<!-- FINAL -->
+
+<div class="page card">
+<img src="photo10.jpg">
+
+<div class="letter" id="letter"></div>
+
+<h2>Happy Birthday My Love 🎂</h2>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
